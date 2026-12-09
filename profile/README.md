@@ -1,49 +1,38 @@
 <h1 align="center"> ImplicitLayer <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-**ImplicitLayer** is a Data Science and Machine Learning company developing intelligent solutions for financial analysis and Natural Language Processing (NLP).
+**ImplicitLayer** is an independent research and engineering project. We investigate the behavior of financial market participants, the flow of liquidity, market inefficiencies, and price-formation mechanisms.
 
 ![](https://user-images.githubusercontent.com/124924248/218569391-b0d95c73-aa78-48e9-8c05-8913daeff8f7.gif)
 
 ## Our technologies
 
-We use cutting-edge technologies in **ML, Data Science and NLP**, but not limited to them - we are constantly exploring new methods. We use **deep neural networks, statistical modeling, reinforcement learning and big data**. We actively develop **hybrid AI models**, combining classical approaches with neural networks for high accuracy and interpretability. Our goal is not just to follow trends, but to **find the best solutions for business**.
+Our core approach integrates quantitative analysis, on-chain analytics, and machine learning. The project’s objective is to develop analytical tools, test research hypotheses, and uncover patterns that can be applied practically in trading and capital management.
 
 ## Development directions
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=%20Data+Analysis%20|%20Machine+Learning%20;Financial+analysis+and+forecasting;Natural+Language+Processing+in+Finance&center=true&width=500&height=50"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=%20Smart+Money%20;Cryptocurrency+Markets+|+DeFi;Machine+Learning+|+Data+Science&center=true&width=500&height=50"></a>
 </p>
 
-**📊 Financial analysis and forecasting**
+**📊 Smart Money & On-chain Analytics**
 
-* Time series analysis
-* Risk modeling
-* Investment portfolio optimization
-* Algorithmic trading and strategy backtesting
+* Tracking and analysis of cryptocurrency wallets.
+* Identification and profiling of Smart Money.
+* Analysis of DEX activity and liquidity distribution.
+* Analysis of capital movement between assets.
 
-**🧠 Machine learning in finance**
+**💰 Cryptocurrency Markets & DeFi**
 
-* Automated model selection 
-* Deep learning 
-* Reinforcement Learning
-* Interpretive AI for model explainability
+* DeFi protocols and liquidity pools.
+* Market inefficiencies between exchanges.
+* Cross-exchange and cross-protocol arbitrage.
 
-**📜 Natural Language Processing (NLP) in Finance**
+**💻 Machine Learning**
 
-* News and Social Media Analysis (Sentiment Analysis)
-* Classification and clustering of financial documents
-* Named Entity Recognition
-* Generating financial reports and forecasts with LLM (Large Language Models)
-
-## Our services
-
-**🔍 Development of custom ML solutions**
-
-**📈 Data analysis and market forecasting**
-
-**📊 Chatbot development**
-
-**🗞 Textual information processing and analysis (NLP)**
+* Time series analysis.
+* Volatility forecasting.
+* Anomaly detection.
+* Statistical modeling.
 
 ## Contacts
 
